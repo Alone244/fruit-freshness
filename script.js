@@ -62,7 +62,7 @@ detectButton.addEventListener("click", async () => {
   try {
     const base64ImageData = await fileToBase64(file);
 
-    const response = await fetch("http://localhost:5000/api/analyze", {
+    const response = await fetch("https://fruit-freshness-backend.onrender.com/api/analyze", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
